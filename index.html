@@ -51,7 +51,7 @@
     
   <div class="cover-frame">
     <div class="bg-box">
-      <img src="/images/cover1.jpg" alt="image frame" />
+      <img src="/images/cover4.jpg" alt="image frame" />
     </div>
     <div class="cover-inner text-center text-white">
       <h1><a href="/">meng</a></h1>
@@ -144,23 +144,33 @@
     
     
     <article
-  id="post-ie/index"
+  id="post-index"
   class="article article-type-post"
   itemscope
   itemprop="blogPost"
   data-scroll-reveal
 >
   <div class="article-inner">
+    
+    <header class="article-header">
+       
+<h2 itemprop="name">
+  <a class="article-title" href="/2021/03/11/index/"
+    >ie兼容性视图备份</a> 
+</h2>
+ 
+
+    </header>
      
     <div class="article-meta">
-      <a href="/2021/03/11/ie/index/" class="article-date">
+      <a href="/2021/03/11/index/" class="article-date">
   <time datetime="2021-03-11T11:30:19.168Z" itemprop="datePublished">2021-03-11</time>
 </a>    
     </div>
       
     <div class="article-entry" itemprop="articleBody">
        
-  <h1 id="ie添加兼容视图"><a href="#ie添加兼容视图" class="headerlink" title="ie添加兼容视图"></a>ie添加兼容视图</h1><h4 id="第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。"><a href="#第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。" class="headerlink" title="第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。"></a><strong>第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。</strong></h4><blockquote>
+  <h4 id="第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。"><a href="#第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。" class="headerlink" title="第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。"></a><strong>第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。</strong></h4><blockquote>
 <figure class="highlight cmd"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">&gt;@<span class="built_in">echo</span> off</span><br><span class="line">&gt;<span class="keyword">if</span> &quot;%~n0&quot; <span class="keyword">equ</span> &quot;兼容性视图设置&quot; <span class="built_in">echo</span>;重命名后再次运行&amp;<span class="built_in">ping</span> /n <span class="number">2</span> <span class="number">0</span> &gt;<span class="built_in">nul</span>&amp; <span class="keyword">exit</span></span><br><span class="line"></span><br><span class="line">&gt;&gt;<span class="built_in">nul</span> reg export &quot;HKCU\Software\Microsoft\Internet Explorer\BrowserEmulation\ClearableListData&quot; &quot;<span class="variable">%tmp%</span>\$.reg&quot; /y</span><br><span class="line">&gt;&gt;&quot;<span class="variable">%tmp%</span>\$.txt&quot; <span class="built_in">more</span> +<span class="number">7</span> &quot;%~f0&quot;</span><br><span class="line">&gt;&gt;(<span class="built_in">type</span> &quot;<span class="variable">%tmp%</span>\$.txt&quot;&amp;<span class="built_in">type</span> &quot;<span class="variable">%tmp%</span>\$.reg&quot;)&gt;兼容性视图设置.bat</span><br><span class="line">&gt;&gt;<span class="built_in">echo</span>;完成，运行生成的批处理文件即可修改兼容性视图设置</span><br><span class="line">&gt;&gt;<span class="built_in">ping</span> /n <span class="number">2</span> <span class="number">0</span> &gt;<span class="built_in">nul</span>&amp; <span class="keyword">exit</span></span><br><span class="line">&gt;&gt;@<span class="built_in">echo</span> off</span><br><span class="line">&gt;&gt;&quot;<span class="variable">%tmp%</span>\t.reg&quot; <span class="built_in">more</span> +<span class="number">5</span> &quot;%~f0&quot;</span><br><span class="line">&gt;&gt;regedit /s &quot;<span class="variable">%tmp%</span>\t.reg&quot;</span><br><span class="line">&gt;&gt;<span class="built_in">echo</span>;兼容性视图设置已修改，请重启IE浏览器</span><br><span class="line">&gt;&gt;<span class="built_in">ping</span> /n <span class="number">2</span> <span class="number">0</span> &gt;<span class="built_in">nul</span>&amp; <span class="keyword">exit</span></span><br></pre></td></tr></table></figure>
 
 </blockquote>
@@ -260,19 +270,11 @@
     </li>
     
     <li class="nav-item">
-      <a class="nav-item-link" href="/categories">分类</a>
-    </li>
-    
-    <li class="nav-item">
       <a class="nav-item-link" href="/travel">旅行</a>
     </li>
     
     <li class="nav-item">
       <a class="nav-item-link" href="/video">视频</a>
-    </li>
-    
-    <li class="nav-item">
-      <a class="nav-item-link" href="/friends">友链</a>
     </li>
     
     <li class="nav-item">
@@ -538,23 +540,6 @@
 
 
 
-    
-    <div id="music">
-    
-    
-    
-    <iframe frameborder="no" border="1" marginwidth="0" marginheight="0" width="200" height="52"
-        src="//music.163.com/outchain/player?type=2&id=29759733&auto=0&height=32"></iframe>
-</div>
-
-<style>
-    #music {
-        position: fixed;
-        right: 15px;
-        bottom: 0;
-        z-index: 998;
-    }
-</style>
     
   </div>
 </body>
