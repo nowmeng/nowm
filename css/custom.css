@@ -31,3 +31,6 @@ body {
     transform: translateX(8rem);
   }
 }
+body {
+  background-color: #ffe4c4;
+}
