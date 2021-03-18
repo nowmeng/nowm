@@ -69,7 +69,7 @@
         <span class="post-meta-item-icon">
             <i class="ri-quill-pen-line"></i>
             <span class="post-meta-item-text"> 字数统计:</span>
-            <span class="post-count">195</span>
+            <span class="post-count">189</span>
         </span>
     </span>
 
@@ -93,10 +93,19 @@
   
     <div class="article-entry" itemprop="articleBody">
        
-  <h4 id="第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。"><a href="#第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。" class="headerlink" title="第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。"></a><strong>第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。</strong></h4><p>@echo off<br>if “%~n0” equ “兼容性视图设置” echo;重命名后再次运行&amp;ping /n 2 0 &gt;nul&amp; exit</p>
-<blockquote>
-<p>nul reg export “HKCU\Software\Microsoft\Internet Explorer\BrowserEmulation\ClearableListData” “%tmp%$.reg” /y<br>“%tmp%$.txt” more +7 “%<del>f0”<br>(type “%tmp%$.txt”&amp;type “%tmp%$.reg”)&gt;兼容性视图设置.bat<br>echo;完成，运行生成的批处理文件即可修改兼容性视图设置<br>ping /n 2 0 &gt;nul&amp; exit<br>@echo off<br>“%tmp%\t.reg” more +5 “%</del>f0”<br>regedit /s “%tmp%\t.reg”<br>echo;兼容性视图设置已修改，请重启IE浏览器<br>ping /n 2 0 &gt;nul&amp; exit</p>
-</blockquote>
+  <h4 id="第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。"><a href="#第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。" class="headerlink" title="第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。"></a><strong>第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。</strong></h4><h6>@echo off</h6>
+<h6>if "%~n0" equ "兼容性视图设置" echo;重命名后再次运行&ping /n 2 0 >nul& exit</h6>
+<h6>>nul reg export "HKCU\Software\Microsoft\Internet Explorer\BrowserEmulation\ClearableListData" "%tmp%\$.reg" /y</h6>
+<h6>>"%tmp%\$.txt" more +7 "%~f0"</h6>
+<h6>(type "%tmp%\$.txt"&type "%tmp%\$.reg")>兼容性视图设置.bat</h6>
+<h6>echo;完成，运行生成的批处理文件即可修改兼容性视图设置</h6>
+<h6>ping /n 2 0 >nul& exit</h6>
+<h6>@echo off</h6>
+<h6>>"%tmp%\t.reg" more +5 "%~f0"</h6>
+<h6>regedit /s "%tmp%\t.reg"</h6>
+<h6>echo;兼容性视图设置已修改，请重启IE浏览器</h6>
+<h6>ping /n 2 0 >nul& exit</h6>
+
 <h4 id="第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。"><a href="#第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。" class="headerlink" title="第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。"></a><strong>第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。</strong></h4> 
       <!-- reward -->
       
