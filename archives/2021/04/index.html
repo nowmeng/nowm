@@ -15,7 +15,7 @@
   
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
   <title>
-    ie兼容性视图备份 |  nowm
+    归档: 2021/4 |  nowm
   </title>
   <meta name="generator" content="hexo-theme-ayer">
   
@@ -48,104 +48,68 @@
       
     <main class="content on">
       <section class="outer">
-  <article
-  id="post-index"
-  class="article article-type-post"
-  itemscope
-  itemprop="blogPost"
-  data-scroll-reveal
->
-  <div class="article-inner">
+  
+  <ul class="ads">
     
-    <header class="article-header">
+        <li>
+            <a href="">
+                <img src="/images/q1.jpg" width="260" alt="易烊千玺大头贴">
+            </a>
+        </li>
+    
+        <li>
+            <a href="">
+                <img src="/images/q2.jpg" width="260" alt="易烊千玺大头贴">
+            </a>
+        </li>
+    
+</ul>
+  
+  
+  <article class="articles">
+    
+    
+    <h1 class="page-type-title">2021/4</h1>
+    
+    
+  
+  
+  
+  
+  
+  
+  <div class="archives-wrap">
+    <div class="archive-year-wrap">
+      <a href="/archives/2021" class="archive-year">2021</a>
+    </div>
+    <div class="archives">
+      
+      <article class="archive-article archive-type-post">
+  <div class="archive-article-inner">
+    <header class="archive-article-header">
+      <a href="/2021/04/20/mysql%E6%95%B0%E6%8D%AE%E5%BA%93%E5%9F%BA%E7%A1%80/" class="archive-article-date">
+  <time datetime="2021-04-20T08:32:06.333Z" itemprop="datePublished">04/20</time>
+</a>
        
-<h1 class="article-title sea-center" style="border-left:0" itemprop="name">
-  ie兼容性视图备份
-</h1>
+<h2 itemprop="name">
+  <a class="archive-article-title" href="/2021/04/20/mysql%E6%95%B0%E6%8D%AE%E5%BA%93%E5%9F%BA%E7%A1%80/"
+    >mysql数据库基础</a> 
+</h2>
  
 
     </header>
-     
-    <div class="article-meta">
-      <a href="/2021/03/11/index/" class="article-date">
-  <time datetime="2021-03-11T11:30:19.168Z" itemprop="datePublished">2021-03-11</time>
-</a>   
-<div class="word_count">
-    <span class="post-time">
-        <span class="post-meta-item-icon">
-            <i class="ri-quill-pen-line"></i>
-            <span class="post-meta-item-text"> 字数统计:</span>
-            <span class="post-count">189</span>
-        </span>
-    </span>
-
-    <span class="post-time">
-        &nbsp; | &nbsp;
-        <span class="post-meta-item-icon">
-            <i class="ri-book-open-line"></i>
-            <span class="post-meta-item-text"> 阅读时长≈</span>
-            <span class="post-count">1 分钟</span>
-        </span>
-    </span>
-</div>
- 
-    </div>
+    
+    
+  </div>
+</article>
       
-    <div class="tocbot"></div>
-
-
-
+      
+    </div>
+  </div>
+  
+  
 
   
-    <div class="article-entry" itemprop="articleBody">
-       
-  <h4 id="第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。"><a href="#第一步-将现有已有的兼容设置导出来备份-复制保存为bat或cmd格式-。" class="headerlink" title="第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。"></a><strong>第一步,将现有已有的兼容设置导出来备份(复制保存为bat或cmd格式)。</strong></h4><h6>@echo off</h6>
-<h6>if "%~n0" equ "兼容性视图设置" echo;重命名后再次运行&ping /n 2 0 >nul& exit</h6>
-<h6>>nul reg export "HKCU\Software\Microsoft\Internet Explorer\BrowserEmulation\ClearableListData" "%tmp%\$.reg" /y</h6>
-<h6>>"%tmp%\$.txt" more +7 "%~f0"</h6>
-<h6>(type "%tmp%\$.txt"&type "%tmp%\$.reg")>兼容性视图设置.bat</h6>
-<h6>echo;完成，运行生成的批处理文件即可修改兼容性视图设置</h6>
-<h6>ping /n 2 0 >nul& exit</h6>
-<h6>@echo off</h6>
-<h6>>"%tmp%\t.reg" more +5 "%~f0"</h6>
-<h6>regedit /s "%tmp%\t.reg"</h6>
-<h6>echo;兼容性视图设置已修改，请重启IE浏览器</h6>
-<h6>ping /n 2 0 >nul& exit</h6>
-
-<h4 id="第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。"><a href="#第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。" class="headerlink" title="第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。"></a><strong>第二步，到时候直接执行第一步导出来的叫做兼容性视图设置的bat文件即可完成导入。</strong></h4> 
-      <!-- reward -->
-      
-    </div>
-    
-
-    <!-- copyright -->
-    
-    <footer class="article-footer">
-       
-    </footer>
-  </div>
-
-   
-  <nav class="article-nav">
-    
-      <a href="/2021/03/13/%E5%A4%A7%E5%AE%B6%E6%9C%89%E5%93%AA%E4%BA%9B%E8%88%8D%E4%B8%8D%E5%BE%97%E6%8B%BF%E5%87%BA%E6%9D%A5%E5%88%86%E4%BA%AB%E7%9A%84%E7%BD%91%E7%AB%99%EF%BC%9F/" class="article-nav-link">
-        <strong class="article-nav-caption">上一篇</strong>
-        <div class="article-nav-title">
-          
-            大家有哪些舍不得拿出来分享的网站？
-          
-        </div>
-      </a>
-    
-    
-  </nav>
-
-   
- 
-   
-     
-</article>
-
 </section>
       <footer class="footer">
   <div class="outer">
@@ -273,23 +237,6 @@
 <script src="/js/lazyload.min.js"></script>
 
 <!-- Tocbot -->
-
-
-<script src="/js/tocbot.min.js"></script>
-
-<script>
-  tocbot.init({
-    tocSelector: '.tocbot',
-    contentSelector: '.article-entry',
-    headingSelector: 'h1, h2, h3, h4, h5, h6',
-    hasInnerContainers: true,
-    scrollSmooth: true,
-    scrollContainer: 'main',
-    positionFixedSelector: '.tocbot',
-    positionFixedClass: 'is-position-fixed',
-    fixedSidebarOffset: 'auto'
-  });
-</script>
 
 <script src="https://cdn.jsdelivr.net/npm/jquery-modal@0.9.2/jquery.modal.min.js"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jquery-modal@0.9.2/jquery.modal.min.css">
