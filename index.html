@@ -232,8 +232,7 @@
 <h5 id="切换数据仓库"><a href="#切换数据仓库" class="headerlink" title="切换数据仓库"></a>切换数据仓库</h5><p> use 数据库名<br> 如下：</p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">mysql&gt; USE firstdatabases;</span><br><span class="line">Database changed</span><br></pre></td></tr></table></figure>
 
-<h3 id="（2）DDL：操作数据库–表"><a href="#（2）DDL：操作数据库–表" class="headerlink" title="（2）DDL：操作数据库–表"></a>（2）DDL：操作数据库–表</h3><p>####&lt;1&gt;创建表</p>
-<p>CREATE TABLE 表名(<br>列名1 数据类型 [约束],<br>列名2 数据类型 [约束],<br>列名n 数据类型 [约束]<br>);</p>
+<h3 id="（2）DDL：操作数据库–表"><a href="#（2）DDL：操作数据库–表" class="headerlink" title="（2）DDL：操作数据库–表"></a>（2）DDL：操作数据库–表</h3><h4 id="lt-1-gt-创建表"><a href="#lt-1-gt-创建表" class="headerlink" title="&lt;1&gt;创建表"></a>&lt;1&gt;创建表</h4><p>CREATE TABLE 表名(<br>列名1 数据类型 [约束],<br>列名2 数据类型 [约束],<br>列名n 数据类型 [约束]<br>);</p>
 <p>常用数据类型：<br>int：整型</p>
 <ul>
 <li>double：浮点型，例如double(5,2)表示最多5位，其中必须有2位小数，即最大值为<br>999.99；默认支持四舍五入；</li>
@@ -258,8 +257,7 @@
 <h5 id="查看表格创建细节"><a href="#查看表格创建细节" class="headerlink" title="查看表格创建细节"></a>查看表格创建细节</h5><p>show create table 表名;<br>如下：</p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">mysql&gt; SHOW CREATE TABLE student;</span><br><span class="line">+---------+--------------------------------------------------------------------------------------------------------------------------+</span><br><span class="line">| Table   | Create Table                                                                                                             |</span><br><span class="line">+---------+--------------------------------------------------------------------------------------------------------------------------+</span><br><span class="line">| student | CREATE TABLE &#96;student&#96; (</span><br><span class="line">  &#96;name&#96; varchar(4) DEFAULT NULL,</span><br><span class="line">  &#96;age&#96; int DEFAULT NULL</span><br><span class="line">) ENGINE&#x3D;InnoDB DEFAULT CHARSET&#x3D;utf8 |</span><br><span class="line">+---------+--------------------------------------------------------------------------------------------------------------------------+</span><br><span class="line">1 row in set (0.01 sec)</span><br></pre></td></tr></table></figure>
 
-<p>####&lt;3&gt;修改列的数据类型、列名</p>
-<p>alter table 表名 change 旧列名 新列名 新的数据类型<br>alter table 表名 modify 旧列名 新列名 新的数据类型<br>如下：</p>
+<h4 id="lt-3-gt-修改列的数据类型、列名"><a href="#lt-3-gt-修改列的数据类型、列名" class="headerlink" title="&lt;3&gt;修改列的数据类型、列名"></a>&lt;3&gt;修改列的数据类型、列名</h4><p>alter table 表名 change 旧列名 新列名 新的数据类型<br>alter table 表名 modify 旧列名 新列名 新的数据类型<br>如下：</p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">mysql&gt; ALTER TABLE student CHANGE name newname VARCHAR(5);</span><br><span class="line">Query OK, 0 rows affected (0.20 sec)</span><br><span class="line">Records: 0  Duplicates: 0  Warnings: 0</span><br></pre></td></tr></table></figure>
 
 <h4 id="lt-4-gt-增加列"><a href="#lt-4-gt-增加列" class="headerlink" title="&lt;4&gt;增加列"></a>&lt;4&gt;增加列</h4><p>alter table 表名 add 新列名 新的数据类型<br>如下：</p>
