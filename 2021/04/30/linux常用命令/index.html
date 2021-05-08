@@ -101,11 +101,18 @@
   
     <div class="article-entry" itemprop="articleBody">
        
-  <h2 id="一-基本知识了解"><a href="#一-基本知识了解" class="headerlink" title="一 基本知识了解"></a>一 基本知识了解</h2><h3 id="1-1-目录结构"><a href="#1-1-目录结构" class="headerlink" title="1.1 目录结构"></a>1.1 目录结构</h3><p><img src="https://img-blog.csdnimg.cn/20210403144059767.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDQ1MTAyMg==,size_16,color_FFFFFF,t_70#pic_center" alt="img"></p>
+  <html>
+
+<header>
+<meta name="referrer" content="never">
+</header>
+## 一 基本知识了解
+
+<h3 id="1-1-目录结构"><a href="#1-1-目录结构" class="headerlink" title="1.1 目录结构"></a>1.1 目录结构</h3><p><img src="http://m.qpic.cn/psc?/V53wkQCd0G69YJ26pNep3OaaPD25HtPP/45NBuzDIW489QBoVep5mcTMR6v2Sr0CzrTOw2NPtNSBK3LOfSlGk1WgiFZos4knn0bNYNDIa2TnO3WtZyVvU.SY4t2EnrB87MbnR8KRQBBU!/b&bo=NwM7AQAAAAADFzw!&rf=viewer_4" alt="img"></p>
 <span id="more"></span>
 
 <p>/bin： 存放二进制可执行文件，常用命令一般都在这里<br>/etc： 存放系统管理和配置文件<br>/home： 存放所有用户文件的根目录，是用户主目录的基点<br>/usr： 用于存放系统应用程序<br>/opt： 额外安装的可选应用程序包所放置的位置<br>/proc： 虚拟文件系统目录，是系统内存的映射。可直接访问这个目录来获取系统信息<br>/root： 超级用户（系统管理员）的主目录<br>/sbin: 存放二进制可执行文件，只有root才能访问。这里存放的是系统管理员使用的系统级别的管理命令和程序<br>/dev： 用于存放设备文件<br>/mnt： 系统管理员安装临时文件系统的安装点，系统提供这个目录是让用户临时挂载其他的文件系统；<br>/boot： 存放用于系统引导时使用的各种文件<br>/lib： 存放着和系统运行相关的库文件<br>/tmp： 用于存放各种临时文件，是公用的临时文件存储点<br>/var： 用于存放运行时需要改变数据的文件，也是某些大文件的溢出区，比方说各种服务的日志文件（系统启动日志等。）等<br>/lost+found： 这个目录平时是空的</p>
-<h3 id="1-2-对比"><a href="#1-2-对比" class="headerlink" title="1.2 对比"></a>1.2 对比</h3><p><img src="https://img-blog.csdnimg.cn/20210403144109853.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDQ1MTAyMg==,size_16,color_FFFFFF,t_70#pic_center" alt="在这里插入图片描述"></p>
+<h3 id="1-2-对比"><a href="#1-2-对比" class="headerlink" title="1.2 对比"></a>1.2 对比</h3><p><img src="http://m.qpic.cn/psc?/V53wkQCd0G69YJ26pNep3OaaPD25HtPP/45NBuzDIW489QBoVep5mcTMR6v2Sr0CzrTOw2NPtNSAImE*kSTQvexdYsOg9xkZJ0c07DyK0x401b0sx7qpr3.fE.HaKsexjdGdYLq.kFT4!/b&bo=OAQKAwAAAAABFwU!&rf=viewer_4" alt="在这里插入图片描述"></p>
 <h3 id="1-3-Linux-链接概念"><a href="#1-3-Linux-链接概念" class="headerlink" title="1.3 Linux 链接概念"></a>1.3 Linux 链接概念</h3><p>Linux 链接分两种，一种被称为硬链接（Hard Link），另一种被称为符号链接（Symbolic Link）。</p>
 <p>情况下，<strong>ln</strong>命令产生硬链接。</p>
 <ul>
@@ -169,7 +176,7 @@
 
 
 <h3 id="2-3-权限命令"><a href="#2-3-权限命令" class="headerlink" title="2.3 权限命令"></a>2.3 权限命令</h3><p>Linux系统是一种典型的多用户系统，不同的用户处于不同的地位，拥有不同的权限。为了保护系统的安全性，Linux系统对不同的用户访问同一文件（包括目录文件）的权限做了不同的规定，在Linux中我们可以使用<strong>ll</strong>或者<strong>ls –l</strong>命令来显示一个文件的属性以及文件所属的用户和组。</p>
-<p><img src="https://img-blog.csdnimg.cn/20210403144209655.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDQ1MTAyMg==,size_16,color_FFFFFF,t_70#pic_center" alt="在这里插入图片描述"></p>
+<p><img src="http://m.qpic.cn/psc?/V53wkQCd0G69YJ26pNep3OaaPD25HtPP/45NBuzDIW489QBoVep5mcc5KlsFYHEofvr6cmHPL0J8CSGTMDdk7BLs.KhZ3dl.fyiW*dEdQIYmLwgSbUymUchE3WaB93om6p5d2uILh68s!/b&bo=tAKzAQAAAAADFzY!&rf=viewer_4" alt="在这里插入图片描述"></p>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">- 当为[ **d** ]则是目录</span><br><span class="line">- 当为[ **-** ]则是文件；</span><br><span class="line">- 若是[ **l** ]则表示为链接文档 ( link file )；</span><br><span class="line">- 若是[ **b** ]则表示为装置文件里面的可供储存的接口设备 ( 可随机存取装置 )；</span><br><span class="line">- 若是[ **c** ]则表示为装置文件里面的串行端口设备，例如键盘、鼠标 ( 一次性读取装置 )。</span><br></pre></td></tr></table></figure>
 
 <p>接下来的字符中，以三个为一组，且均为<strong>『rwx』</strong> 的三个参数的组合。其中，**[ r ]代表可读(read)、[ w ]代表可写(write)、[ x ]代表可执行(execute)<strong>,要注意的是，这三个权限的位置不会改变，如果没有权限，就会出现减号</strong>[ - ]**而已。从左至右用0-9这些数字来表示。第0位确定文件类型，第1-3位确定属主（该文件的所有者）拥有该文件的权限。第4-6位确定属组（所有者的同组用户）拥有该文件的权限，第7-9位确定其他用户拥有该文件的权限。</p>
@@ -283,13 +290,13 @@
 </ul>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">.&#x2F;src&#x2F;redis-server</span><br></pre></td></tr></table></figure>
 
-<p><img src="https://img-blog.csdnimg.cn/20210404182240970.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NDQ1MTAyMg==,size_16,color_FFFFFF,t_70#pic_center" alt="在这里插入图片描述"></p>
+<p><img src="http://m.qpic.cn/psc?/V53wkQCd0G69YJ26pNep3OaaPD25HtPP/45NBuzDIW489QBoVep5mcc5KlsFYHEofvr6cmHPL0J8xka7yi00WAJYiu5dYjyk8fM6dc67OG0EG**0clOiYovQqBsWYI.5u.y9gblvC0ZQ!/b&bo=VQa5AQAAAAADF9k!&rf=viewer_4" alt="在这里插入图片描述"></p>
 <ul>
 <li>连接测试</li>
 </ul>
 <figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">.&#x2F;src&#x2F;redis-cli </span><br></pre></td></tr></table></figure>
 
-<p><img src="https://img-blog.csdnimg.cn/20210404182250919.png#pic_center" alt="在这里插入图片描述"></p>
+<p><img src="http://m.qpic.cn/psc?/V53wkQCd0G69YJ26pNep3OaaPD25HtPP/45NBuzDIW489QBoVep5mcc5KlsFYHEofvr6cmHPL0J9CiLglPqP8gs3Wk*QjFHie1s1AdtecZnju.psE*wPgnffEm0Zb.V0hwIgt04fds9E!/b&bo=IgSAAAAAAAADF5Q!&rf=viewer_4" alt="在这里插入图片描述"></p>
 <ul>
 <li>思考，可以设置开机自启吗？</li>
 </ul>
@@ -304,7 +311,8 @@
 <ul>
 <li>运行Tomcat，进入bin目录，和我们以前在Windows下看的都是一样的</li>
 </ul>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># 执行：startup.sh --&gt;启动tomcat</span><br><span class="line"># 执行：shutdown.sh --&gt;关闭tomcat</span><br><span class="line">.&#x2F;startup.sh</span><br><span class="line">.&#x2F;shutdown.sh</span><br></pre></td></tr></table></figure> 
+<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># 执行：startup.sh --&gt;启动tomcat</span><br><span class="line"># 执行：shutdown.sh --&gt;关闭tomcat</span><br><span class="line">.&#x2F;startup.sh</span><br><span class="line">.&#x2F;shutdown.sh</span><br></pre></td></tr></table></figure>
+</html> 
       <!-- reward -->
       
     </div>
